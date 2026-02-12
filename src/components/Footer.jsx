@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Linkedin, Facebook, Youtube } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
-import logoWhite from '../../assets/Logo2 White.svg';
+import logoWhite from "../assets/Logo2 White.svg";
 
 const Footer = () => {
     const { t } = useTranslation();
