@@ -1,0 +1,160 @@
+{
+    "navbar": {
+        "brand_rnd": "RND",
+        "overview": "Agzul",
+        "focus_areas": "Igran n Uked",
+        "products": "Ifarisn",
+        "customers": "Imsaɣen",
+        "contact": "Siwel-aɣ-d",
+        "services": "Imeẓla",
+        "approach": "Abrid-nneɣ",
+        "start_project": "Bdu Asenfar"
+    },
+    "landing_hero": {
+        "rotating_words": [
+            "Marhaba",
+            "Ansuf Yis-wen",
+            "Beinvienue"
+        ],
+        "title_start": "Tamusni i",
+        "title_highlight": "tneflit-inek.",
+        "description": "Tifratin tiknulujiyin timezwura d tstratejiyin yettwafṣl-en iwakken ad terr ticsiwin-inek d tignatin n rrbeḥ.",
+        "cta": "Ad nemeslay ɣef tamuɣli-nek"
+    },
+    "landing_services": {
+        "title": "Igejdanen n Tmusni-nneɣ",
+        "cards": [
+            {
+                "title": "Asnulfu n AI",
+                "items": [
+                    "Workflow AI: Asewjed n yiberdan n uxeddim.",
+                    "Agent AI: Imeɛiwnen imusnawen d Chatbots."
+                ]
+            },
+            {
+                "title": "Tneflit n IT",
+                "items": [
+                    "Tneflit n Apps: Isnase n Mobile d Web.",
+                    "Asdukkel n Inagrawen: CRM (Odoo/SuiteCRM), ERP.",
+                    "Tifratin n Cloud Yettwafṣl-en."
+                ]
+            },
+            {
+                "title": "Tastratiejt Taḍiḍitalt",
+                "items": [
+                    "Marketing AI: Asewjed n Marketing d Tneflit.",
+                    "Tawwurt n AI: Tasestant d Usesteb."
+                ]
+            }
+        ]
+    },
+    "landing_approach": {
+        "title": "Seg Tikupti ɣer Umedya",
+        "subtitle": "Tarrayt-nneɣ i uselkem arurad.",
+        "steps": [
+            {
+                "id": 1,
+                "title": "Tscid tacsiwt?",
+                "desc": "Yal asenfar yebda s wugur neɣ tagnit."
+            },
+            {
+                "id": 2,
+                "title": "Bḍu tamuɣli-nek",
+                "desc": "Neẓra ayen teḥwaǧed, nessbedad tastratiejt yelhan, u nessnulfuy amedya s zreb."
+            },
+            {
+                "id": 3,
+                "title": "Nebnu tifrat-inek",
+                "desc": "Tneflit taruradt d talsawt i wesebded d uzenzi n tifrat-inek."
+            }
+        ]
+    },
+    "landing_footer": {
+        "home": "Axxam",
+        "contact": "Siwel-aɣ-d",
+        "privacy": "Tabaḍnit",
+        "rights": "© {{year}} CLAIVAX. Izerfan akk ttwahṛzen."
+    },
+    "values": {
+        "title": "Azalen-nneɣ Igejdanen",
+        "prof_title": "Tasadart",
+        "prof_desc": "Imdanen-nneɣ d ayen yelhan akk ɣur-nneɣ. Neqqim d wid id-yettaken lali leɛli iwakken ad nḍmen rida n umseqdac.",
+        "inn_title": "Asnulfu",
+        "inn_desc": "Nettnadi ɣef usnulfu yal ass, nessnernay tiknulujit-nneɣ iwakken ad neqqim d imzwura.",
+        "int_title": "Laman",
+        "int_desc": "Nettaṭṭaf deg tesfawt d laman, nebnu laman s uqader n lɛahd ɣef tmeẓla tusnawant tameẓlayt."
+    },
+    "footer": {
+        "brand_rnd": "RND",
+        "overview": "Agzul",
+        "focus_areas": "Igran n Uked",
+        "products": "Ifarisn",
+        "customers": "Imsaɣen",
+        "contact": "Siwel-aɣ-d",
+        "rights_reserved": "CLAIVAX Unadi d Tneflit. Izerfan akk ttwahṛzen."
+    },
+    "hero": {
+        "title_start": "Nettarra iɣbelan d tafentazit.",
+        "description": "Claivax tettarra asnulfu atrar d tilawt tamgurant yettwanesben. Netteddu deg ubeddel n iɣbelan iknulujiyen iweɛren ɣer unerni yelhan, nesselmad tuddsa s tneflit n tneɣruft tasadart, tamusnawit, d tewjed i yimal.",
+        "mission": "Tamawta-nneɣ d asemɣer n tuddsa s tneflit n tateknulujit tamezwarut, tamusnawit, d tewjed i yimal.",
+        "vision": "Tamuɣli-nneɣ d ad nili d imezwura deg tneflit n tateknulujit n teywalt s useqdec n AI amesdul."
+    },
+    "focus_areas": {
+        "title": "Igran-nneɣ n Uked",
+        "area1_title": "Unadi d Tneflit n Telecom n Yimal",
+        "area1_desc": "Nella deg tesga n ORAN d AI-RAN, nessawaḍ seg 5G-Advanced ɣer 6G.",
+        "area2_title": "Tneflit n AI",
+        "area2_desc": "Nesneflay imeddukal n wawal imceṭuḥen (SLMs) i yettuseqdcen deg temguri, nesselmad afud d useqdec n AI amesdul.",
+        "area3_title": "Anagraw n IT",
+        "area3_desc": "Seg isnasen n web d mobile ɣer tneflit n cloud, nebennu ifassen n umḍin i yettwaggan i wakken ad yelhu d twuri-inek.",
+        "area4_title": "Tasestant d Usileɣ",
+        "area4_desc": "Nettmuddu tiɣri n usileɣ ɣef tneflit n tateknulujit d usileɣ n 5G d AI."
+    },
+    "prototypes": {
+        "title": "Timudmin Timezwura Timiraniyin",
+        "subtitle": "Nessnulfuy ass-a i tneɣruft n uzekka.",
+        "proto1_title": "Tifratin n 5G SA Open RAN Yemmden",
+        "proto1_detail1": "Tifrat n 5G SA yemmden i yetteddun ɣef wallalen COTS.",
+        "proto1_detail2": "Tasga Tamezwarut: Tamecceqt n RAN ibḍan (CU/DU) i d-yettaken iẓeḍwan usligen i yimzenza i temguriwin am minen d yipuṛen.",
+        "proto2_title": "Akniw Amḍin s Tmusni Tamagzut",
+        "proto2_detail1": "Tunɣilt tamḍint n tewtilin n uẓeḍwan i usimwaz d usewjed.",
+        "proto2_detail2": "Tasga Tamezwarut: Tessuruf i yimesatayen ad simwazen tajumma, ajeṛṛiḍ, d tignatin n tezmer deg usenfar uqbel asbeddi.",
+        "proto3_title": "Aneḍḍun n Yiles Amecṭuḥ",
+        "proto3_detail1": "Tamenna n AI tadeblant yesseqdacen ineḍḍunen n yiles imecṭuḥen (SLMs) yettwasilɣen ɣef yisalen n telecom.",
+        "proto3_detail2": "Tasga Tamezwarut: Tettak-d anẓa ɣef wuguren n uẓeḍwan d ufrura n tsebba tamezwarut (RCA) s uḥraz n tbaḍnit n yisalen."
+    },
+    "clients": {
+        "title": "Wi Nqeddac",
+        "subtitle": "Nettekki d tuddhiwin i yeḥwaǧen tanaḍt taɣelnant, taḥerzit, d tmeẓla.",
+        "client1_title": "Imsuddsen n Yiẓeḍwan n Tilifun (MNOs)",
+        "client1_desc": "Imsuddsen iɣelnawen d yimezwura i yettnadin ɣef tneflit n 6G.",
+        "client2_title": "Timura n Temguri (Industry 4.0)",
+        "client2_desc": "Igran igejdanen - am minen, ipuṛen d tfasa - i yeḥwaǧen iẓeḍwan n 5G usligen i wakat urid.",
+        "client3_title": "Awanek d Tneflit",
+        "client3_desc": "Tiduwwa tiɣelnawin i yettaken azal i tbaḍnit n yisalen d tanaḍt n teywalt taɣelnant."
+    },
+    "contact": {
+        "title": "Ad Nemeslay ɣef Usenfar-inek",
+        "subtitle": "Agraw nneɣ n unadi d tneflit yewjed ad yerr ticsiwin-inek ɣer tegnatin. Siwel-aɣ-d.",
+        "form_title": "Azen-aɣ-d izen",
+        "name_label": "Isem *",
+        "name_placeholder": "Isem-inek",
+        "email_label": "Imayl *",
+        "email_placeholder": "name@company.com",
+        "phone_label": "Tiliɣri *",
+        "phone_placeholder": "+213 555 000 000",
+        "subject_label": "Asentel",
+        "message_label": "Izen",
+        "message_placeholder": "Ssegzi-d asenfar-inek...",
+        "send_button": "Azen Izen",
+        "sending": "Ittazen...",
+        "success_message": "Izen yettwazen, ad d-nerr fell-ak.",
+        "subjects": {
+            "telecom_rnd": "Unadi d Tneflit n Telecom",
+            "ai_dev": "Tneflit n AI",
+            "it_ecosystems": "Anagraw n IT",
+            "consulting": "Tasestant d Usileɣ",
+            "other": "Ayen nniḍen"
+        }
+    }
+}

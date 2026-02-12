@@ -1,0 +1,160 @@
+{
+    "navbar": {
+        "brand_rnd": "RND",
+        "overview": "Overview",
+        "focus_areas": "Focus Area",
+        "products": "Products",
+        "customers": "Customers",
+        "contact": "Contact",
+        "services": "Services",
+        "approach": "Approach",
+        "start_project": "Start a Project"
+    },
+    "landing_hero": {
+        "rotating_words": [
+            "Marhaba",
+            "Ansuf Yis-wen",
+            "Beinvienue"
+        ],
+        "title_start": "Intelligence driving",
+        "title_highlight": "your growth.",
+        "description": "Advanced technological solutions and tailored strategies to transform your challenges into opportunities for success.",
+        "cta": "Let's discuss your vision"
+    },
+    "landing_services": {
+        "title": "Our Pillars of Expertise",
+        "cards": [
+            {
+                "title": "AI Innovation",
+                "items": [
+                    "AI Workflow: Business process automation.",
+                    "AI Agent: Intelligent assistants and Chatbots."
+                ]
+            },
+            {
+                "title": "IT Development",
+                "items": [
+                    "App Development: Mobile & Web Applications.",
+                    "Systems Integration: CRM (Odoo/SuiteCRM), ERP.",
+                    "Custom Cloud Solutions."
+                ]
+            },
+            {
+                "title": "Digital Strategy",
+                "items": [
+                    "AI Marketing: Marketing Automation & Growth.",
+                    "AI Maturity: Consulting and Audit."
+                ]
+            }
+        ]
+    },
+    "landing_approach": {
+        "title": "From Idea to Prototype",
+        "subtitle": "Our methodology for rapid execution.",
+        "steps": [
+            {
+                "id": 1,
+                "title": "Have a challenge?",
+                "desc": "Every project starts with a problem or an opportunity."
+            },
+            {
+                "id": 2,
+                "title": "Share your vision",
+                "desc": "We analyze your needs, define the optimal strategy, and rapidly develop a prototype."
+            },
+            {
+                "id": 3,
+                "title": "We build your solution",
+                "desc": "Rapid and iterative development to validate and launch your solution."
+            }
+        ]
+    },
+    "landing_footer": {
+        "home": "Home",
+        "contact": "Contact",
+        "privacy": "Privacy",
+        "rights": "© {{year}} CLAIVAX. All rights reserved."
+    },
+    "values": {
+        "title": "Our Core Values",
+        "prof_title": "Professionalism",
+        "prof_desc": "Our people are our greatest asset. We are dedicated to delivering excellence that ensures total customer satisfaction.",
+        "inn_title": "Innovation",
+        "inn_desc": "We pursue innovation every day, continuously advancing our technology to stay ahead.",
+        "int_title": "Integrity",
+        "int_desc": "We uphold transparency and security, building trust through a steadfast commitment to responsible AI."
+    },
+    "footer": {
+        "brand_rnd": "RND",
+        "overview": "Overview",
+        "focus_areas": "Focus Area",
+        "products": "Products",
+        "customers": "Customers",
+        "contact": "Contact",
+        "rights_reserved": "CLAIVAX Research & Development. All rights reserved."
+    },
+    "hero": {
+        "title_start": "Transform challenges into success.",
+        "description": "Claivax converts cutting-edge innovation into deployable industrial reality. We transform complex technical challenges into scalable growth, empowering organizations with sovereign, intelligent, and future-ready infrastructure.",
+        "mission": "Our mission is to empower organizations with intelligent, secure, and future-ready infrastructure.",
+        "vision": "Our Vision is to be a leader in next-generation network solutions by building networks with responsible AI."
+    },
+    "focus_areas": {
+        "title": "Our Core Focus Areas",
+        "area1_title": "Next-Gen Telecom R&D",
+        "area1_desc": "We are at the forefront of ORAN and AI-RAN architectures, driving the transition from 5G-Advanced toward the 6G era.",
+        "area2_title": "Specialized AI Development",
+        "area2_desc": "We develop and fine-tune Small Language Models (SLMs) specifically optimized for industry requirements, ensuring high performance with a focus on Responsible AI frameworks.",
+        "area3_title": "Custom IT Ecosystems",
+        "area3_desc": "From robust web and mobile applications to cloud-native infrastructure, we build digital tools that are secure, scalable, and tailored to your specific business logic.",
+        "area4_title": "Strategic Consulting & Training",
+        "area4_desc": "We provide expert guidance on digital transformation and technical training to help teams master emerging technologies like 5G and AI-driven automation."
+    },
+    "prototypes": {
+        "title": "Ongoing Prototypes",
+        "subtitle": "Innovating for tomorrow's infrastructure today.",
+        "proto1_title": "E2E 5G SA Open RAN",
+        "proto1_detail1": "A fully localized, end-to-end 5G Standalone solution running on COTS hardware.",
+        "proto1_detail2": "Key Feature: Decoupled RAN architecture (CU/DU) enabling vendor-agnostic private networks for industries like mining and ports.",
+        "proto2_title": "AI-Driven Digital Twin",
+        "proto2_detail1": "A high-fidelity virtual replica of physical network assets for advanced simulation and planning.",
+        "proto2_detail2": "Key Feature: Allows operators to simulate coverage, interference, and capacity scenarios to optimize CAPEX before physical deployment.",
+        "proto3_title": "Small Language Model",
+        "proto3_detail1": "An edge-native AI module utilizing Small Language Models (SLMs) specifically trained on telecom logs.",
+        "proto3_detail2": "Key Feature: Predicts network anomalies and automates root-cause analysis (RCA) while ensuring data privacy remains on-premise."
+    },
+    "clients": {
+        "title": "Who We Serve",
+        "subtitle": "We partner with organizations that demand secure, efficient, and sovereign infrastructure.",
+        "client1_title": "Mobile Network Operators (MNOs)",
+        "client1_desc": "Regional and Tier-1 operators adopting open interfaces to drive innovation and the evolution toward 6G.",
+        "client2_title": "Industrial Enterprises (Industry 4.0)",
+        "client2_desc": "Critical sectors—specifically Mining, Ports, and Energy—requiring private, low-latency 5G networks for automation.",
+        "client3_title": "Government & Defense",
+        "client3_desc": "National entities prioritizing data sovereignty and fully localized communication infrastructure."
+    },
+    "contact": {
+        "title": "Let's Discuss Your Future Project",
+        "subtitle": "Our R&D team is ready to transform your challenges into opportunities. Contact us for a consultation.",
+        "form_title": "Send Us a Message",
+        "name_label": "Full Name *",
+        "name_placeholder": "John Doe",
+        "email_label": "Professional Email *",
+        "email_placeholder": "john@company.com",
+        "phone_label": "Phone *",
+        "phone_placeholder": "+213 555 000 000",
+        "subject_label": "Subject",
+        "message_label": "Message",
+        "message_placeholder": "Describe your project...",
+        "send_button": "Send Message",
+        "sending": "Sending...",
+        "success_message": "Message sent, we will contact you shortly.",
+        "subjects": {
+            "telecom_rnd": "Next-Gen Telecom R&D",
+            "ai_dev": "Specialized AI Development",
+            "it_ecosystems": "Custom IT Ecosystems",
+            "consulting": "Strategic Consulting & Training",
+            "other": "Other"
+        }
+    }
+}

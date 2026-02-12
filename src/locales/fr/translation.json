@@ -1,0 +1,160 @@
+{
+    "navbar": {
+        "brand_rnd": "RND",
+        "overview": "Aperçu",
+        "focus_areas": "Domaines d'Action",
+        "products": "Produits",
+        "customers": "Clients",
+        "contact": "Contact",
+        "services": "Services",
+        "approach": "Approche",
+        "start_project": "Démarrer un projet"
+    },
+    "landing_hero": {
+        "rotating_words": [
+            "Marhaba",
+            "Ansuf Yis-wen",
+            "Bienvenue"
+        ],
+        "title_start": "L'Intelligence au service de",
+        "title_highlight": "votre croissance.",
+        "description": "Des solutions technologiques avancées et des stratégies sur mesure pour transformer vos défis en opportunités de réussite.",
+        "cta": "Discutons de votre vision"
+    },
+    "landing_services": {
+        "title": "Nos Piliers d'Expertise",
+        "cards": [
+            {
+                "title": "Innovation IA",
+                "items": [
+                    "Workflow IA: Automatisation des processus métier.",
+                    "Agent IA: Assistants intelligents et Chatbots."
+                ]
+            },
+            {
+                "title": "Développement IT",
+                "items": [
+                    "App Development: Applications Mobile & Web.",
+                    "Intégration Systèmes: CRM (Odoo/SuiteCRM), ERP.",
+                    "Solutions Cloud sur mesure."
+                ]
+            },
+            {
+                "title": "Stratégie Digitale",
+                "items": [
+                    "Marketing IA: Marketing Automation & Growth.",
+                    "Maturité IA: Consulting et Audit."
+                ]
+            }
+        ]
+    },
+    "landing_approach": {
+        "title": "De l'Idée au Prototype",
+        "subtitle": "Notre méthodologie pour une exécution rapide.",
+        "steps": [
+            {
+                "id": 1,
+                "title": "Vous avez un défi ?",
+                "desc": "Chaque projet commence par une problématique ou une opportunité."
+            },
+            {
+                "id": 2,
+                "title": "Partagez votre vision",
+                "desc": "Nous analysons vos besoins et définissons la stratégie optimale et développons rapidement un prototype."
+            },
+            {
+                "id": 3,
+                "title": "Nous réalisons votre solution",
+                "desc": "Développement rapide et itératif pour valider et lancer votre solution."
+            }
+        ]
+    },
+    "landing_footer": {
+        "home": "Accueil",
+        "contact": "Contact",
+        "privacy": "Confidentialité",
+        "rights": "© {{year}} CLAIVAX. Tous droits réservés."
+    },
+    "values": {
+        "title": "Nos Valeurs Fondamentales",
+        "prof_title": "Professionnalisme",
+        "prof_desc": "Notre équipe est notre plus grand atout. Nous sommes dévoués à fournir une excellence qui garantit la satisfaction totale du client.",
+        "inn_title": "Innovation",
+        "inn_desc": "Nous poursuivons l'innovation chaque jour, faisant progresser continuellement notre technologie pour rester en tête.",
+        "int_title": "Intégrité",
+        "int_desc": "Nous défendons la transparence et la sécurité, bâtissant la confiance grâce à un engagement inébranlable envers une IA responsable."
+    },
+    "footer": {
+        "brand_rnd": "RND",
+        "overview": "Aperçu",
+        "focus_areas": "Domaines d'Action",
+        "products": "Produits",
+        "customers": "Clients",
+        "contact": "Contact",
+        "rights_reserved": "CLAIVAX Recherche & Développement. Tous droits réservés."
+    },
+    "hero": {
+        "title_start": "Transformer les défis en succès.",
+        "description": "Claivax transforme l'innovation de pointe en une réalité industrielle déployable. Nous transformons les défis techniques complexes en une croissance évolutive, en dotant les organisations d'une infrastructure souveraine, intelligente et prête pour l'avenir.",
+        "mission": "Notre mission est de doter les organisations d'infrastructures intelligentes, sécurisées et prêtes pour l'avenir.",
+        "vision": "Notre vision est d'être un leader des solutions réseaux de nouvelle génération en construisant des réseaux avec une IA responsable."
+    },
+    "focus_areas": {
+        "title": "Nos Domaines d'Action",
+        "area1_title": "R&D Télécom Nouvelle Génération",
+        "area1_desc": "Nous sommes à l'avant-garde des architectures ORAN et AI-RAN, pilotant la transition de la 5G-Advanced vers l'ère de la 6G.",
+        "area2_title": "Développement IA Spécialisé",
+        "area2_desc": "Nous développons et affinons des petits modèles de langage (SLM) spécifiquement optimisés pour les exigences industrielles, garantissant une haute performance avec un accent sur les cadres d'IA responsable.",
+        "area3_title": "Écosystèmes IT Personnalisés",
+        "area3_desc": "Des applications web et mobiles robustes aux infrastructures cloud-native, nous construisons des outils numériques sécurisés, évolutifs et adaptés à votre logique métier spécifique.",
+        "area4_title": "Conseil Stratégique & Formation",
+        "area4_desc": "Nous fournissons des conseils d'experts sur la transformation numérique et une formation technique pour aider les équipes à maîtriser les technologies émergentes comme la 5G et l'automatisation pilotée par l'IA."
+    },
+    "prototypes": {
+        "title": "Prototypes en Cours",
+        "subtitle": "Innover pour l'infrastructure de demain, aujourd'hui.",
+        "proto1_title": "Open RAN 5G SA de bout en bout",
+        "proto1_detail1": "Une solution 5G Standalone entièrement localisée fonctionnant sur du matériel COTS.",
+        "proto1_detail2": "Caractéristique clé : Architecture RAN découplée (CU/DU) permettant des réseaux privés indépendants des fournisseurs pour des industries comme les mines et les ports.",
+        "proto2_title": "Jumeau Numérique Piloté par IA",
+        "proto2_detail1": "Une réplique virtuelle haute fidélité des actifs physiques du réseau pour une simulation et une planification avancées.",
+        "proto2_detail2": "Caractéristique clé : Permet aux opérateurs de simuler des scénarios de couverture, d'interférence et de capacité pour optimiser les CAPEX avant le déploiement physique.",
+        "proto3_title": "Petit Modèle de Langage (SLM)",
+        "proto3_detail1": "Un module d'IA natif en périphérie utilisant des petits modèles de langage (SLM) spécifiquement entraînés sur les journaux télécoms.",
+        "proto3_detail2": "Caractéristique clé : Prédit les anomalies du réseau et automatise l'analyse des causes profondes (RCA) tout en garantissant que la confidentialité des données reste sur site."
+    },
+    "clients": {
+        "title": "Qui Nous Servons",
+        "subtitle": "Nous travaillons avec des organisations qui exigent une infrastructure sécurisée, efficace et souveraine.",
+        "client1_title": "Opérateurs de Réseaux Mobiles (MNO)",
+        "client1_desc": "Opérateurs régionaux et de premier rang adoptant des interfaces ouvertes pour stimuler l'innovation et l'évolution vers la 6G.",
+        "client2_title": "Entreprises Industrielles (Industrie 4.0)",
+        "client2_desc": "Secteurs critiques — spécifiquement Mines, Ports et Énergie — nécessitant des réseaux 5G privés à faible latence pour l'automatisation.",
+        "client3_title": "Gouvernement & Défense",
+        "client3_desc": "Entités nationales priorisant la souveraineté des données et une infrastructure de communication entièrement localisée."
+    },
+    "contact": {
+        "title": "Discutons de Votre Projet",
+        "subtitle": "Notre équipe R&D est prête à transformer vos défis en opportunités. Contactez-nous pour une consultation.",
+        "form_title": "Envoyez-nous un Message",
+        "name_label": "Nom Complet *",
+        "name_placeholder": "Jean Dupont",
+        "email_label": "Email Professionnel *",
+        "email_placeholder": "jean@entreprise.com",
+        "phone_label": "Téléphone *",
+        "phone_placeholder": "+213 555 000 000",
+        "subject_label": "Sujet",
+        "message_label": "Message",
+        "message_placeholder": "Décrivez votre projet...",
+        "send_button": "Envoyer le Message",
+        "sending": "Envoi en cours...",
+        "success_message": "Message envoyé, nous vous contacterons sous peu.",
+        "subjects": {
+            "telecom_rnd": "R&D Télécom Nouvelle Génération",
+            "ai_dev": "Développement IA Spécialisé",
+            "it_ecosystems": "Écosystèmes IT Personnalisés",
+            "consulting": "Conseil Stratégique & Formation",
+            "other": "Autre"
+        }
+    }
+}
